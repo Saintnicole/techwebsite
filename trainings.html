@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ziplock — Tech Training & Solutions</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="training.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <div class="logo-mark">Z</div>
+        <div class="logo-text">
+          <span class="brand">Ziplock</span>
+          <small class="tag">Tech Training & Solutions</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#stats">Impact</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-content glass">
+      <div class="hero-left">
+        <h1>Ziplock — Empowering innovation with tech training & solutions</h1>
+        <p class="lead">Learn. Build. Transform. We craft web & mobile apps, provide industry-aligned bootcamps, and deliver enterprise tech solutions that scale.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#services">Get Started</a>
+          <a class="btn outline" href="#contact">Contact Us</a>
+        </div>
+
+        <div class="quick-stats">
+          <div>
+            <strong id="trainedCount">0</strong>
+            <span>People Trained</span>
+          </div>
+          <div>
+            <strong id="projectsCount">0</strong>
+            <span>Projects Delivered</span>
+          </div>
+          <div>
+            <strong id="partnersCount">0</strong>
+            <span>Partners</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card glass contact-card">
+          <h3>Quick Contact</h3>
+          <form id="heroContact">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Your email" required />
+            <select name="interest">
+              <option value="">I'm interested in...</option>
+              <option value="web">Web Development</option>
+              <option value="mobile">Mobile Apps</option>
+              <option value="training">Training</option>
+              <option value="cloud">Cloud/IT</option>
+            </select>
+            <button class="btn small" type="submit">Send Inquiry</button>
+          </form>
+          <p class="muted"><i class="fa fa-phone"></i> +1 (555) 123-4567 &nbsp; <i class="fa fa-envelope"></i> hello@ziplock.tech</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Our Services</h2>
+      <p class="section-desc">We deliver end-to-end solutions tailored to startups and enterprises, plus hands-on training programs.</p>
+
+      <div class="grid services-grid">
+        <article class="service card glass">
+          <i class="fa fa-code fa-2x service-icon"></i>
+          <h3>Web Development</h3>
+          <p>Custom responsive websites, progressive web apps, e-commerce, and CMS integrations built with best practices.</p>
+        </article>
+
+        <article class="service card glass">
+          <i class="fa fa-mobile-screen-button fa-2x service-icon"></i>
+          <h3>Mobile App Development</h3>
+          <p>Native and cross-platform mobile apps — from prototyping to deployment on app stores.</p>
+        </article>
+
+        <article class="service card glass">
+          <i class="fa fa-graduation-cap fa-2x service-icon"></i>
+          <h3>Tech Training & Bootcamps</h3>
+          <p>Immersive bootcamps and corporate training: Frontend, Backend, Fullstack and Mobile, tailored for real jobs.</p>
+        </article>
+
+        <article class="service card glass">
+          <i class="fa fa-cloud fa-2x service-icon"></i>
+          <h3>Cloud & IT Solutions</h3>
+          <p>Cloud migration, DevOps pipelines, serverless setups and managed services to scale your infrastructure.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training" class="section alt-bg">
+    <div class="container training-grid">
+      <div class="training-info">
+        <h2>Training Programs</h2>
+        <p>Industry-aligned curricula focused on hands-on projects, mentorship and career support.</p>
+
+        <ul class="program-list">
+          <li><strong>Frontend Development</strong> — HTML, CSS, JavaScript, React.</li>
+          <li><strong>Backend Development</strong> — Node.js, Express, Databases, APIs.</li>
+          <li><strong>Mobile Apps</strong> — React Native / Flutter, Testing, Deployment.</li>
+          <li><strong>Fullstack</strong> — Integrated projects and deployment pipelines.</li>
+          <li><strong>Cloud & DevOps</strong> — AWS/GCP basics, CI/CD and containerization.</li>
+        </ul>
+
+        <a class="btn primary" href="#contact">Enroll Now</a>
+      </div>
+
+      <div class="training-image glass">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=7a8d4c3e7b8a" alt="students learning coding" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>About Ziplock</h2>
+        <p>Ziplock is a full-service tech training and solutions company. We’re on a mission to close the skills gap by providing practical training and delivering robust software for businesses. Our team combines industry experience, pedagogical best practices, and a product-first mindset.</p>
+
+        <h3>Mission</h3>
+        <p>To empower individuals and organizations through practical tech education and high-quality engineering solutions.</p>
+
+        <a class="btn outline" href="#partners">Our Partners</a>
+      </div>
+
+      <div class="about-stats glass">
+        <div class="stat">
+          <h3><i class="fa fa-star"></i> 4.8</h3>
+          <p>Average Rating</p>
+        </div>
+        <div class="stat">
+          <h3><i class="fa fa-users"></i> 1,200+</h3>
+          <p>People Trained</p>
+        </div>
+        <div class="stat">
+          <h3><i class="fa fa-briefcase"></i> 140+</h3>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="stat">
+          <h3><i class="fa fa-handshake-simple"></i> 30</h3>
+          <p>Strategic Partners</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT / STATS (anchor target) -->
+  <section id="stats" class="section alt-bg">
+    <div class="container">
+      <h2>Impact & Reach</h2>
+      <div class="grid stats-grid">
+        <div class="stat-card glass">
+          <h3 id="counter-trained">0</h3>
+          <p>Graduates</p>
+        </div>
+        <div class="stat-card glass">
+          <h3 id="counter-jobs">0</h3>
+          <p>Jobs Secured</p>
+        </div>
+        <div class="stat-card glass">
+          <h3 id="counter-products">0</h3>
+          <p>Products Shipped</p>
+        </div>
+        <div class="stat-card glass">
+          <h3 id="counter-partners">0</h3>
+          <p>Trusted Partners</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section id="partners" class="section">
+    <div class="container">
+      <h2>Our Partners</h2>
+      <p class="section-desc">We collaborate with industry leaders to ensure training and solutions are relevant and cutting-edge.</p>
+
+      <div class="partners-row">
+        <img alt="partner logo" src="https://via.placeholder.com/160x60?text=Partner+1" />
+        <img alt="partner logo" src="https://via.placeholder.com/160x60?text=Partner+2" />
+        <img alt="partner logo" src="https://via.placeholder.com/160x60?text=Partner+3" />
+        <img alt="partner logo" src="https://via.placeholder.com/160x60?text=Partner+4" />
+      </div>
+
+      <div class="testimonials">
+        <article class="testimonial card glass">
+          <p>"Ziplock's bootcamp was rigorous and practical — I built a portfolio that got me hired within 3 months."</p>
+          <footer><strong>— Aisha M., Frontend Developer</strong></footer>
+        </article>
+
+        <article class="testimonial card glass">
+          <p>"They rebuilt our consumer app and improved performance by 60%. Highly professional."</p>
+          <footer><strong>— Onuora K., CEO, Retail App</strong></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt-bg contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info glass">
+        <h2>Contact Us</h2>
+        <p>Want to work together or join our next cohort? Reach out — we'll get back within 48 hours.</p>
+
+        <ul class="contact-list">
+          <li><i class="fa fa-map-marker-alt"></i> <a href="https://maps.google.com/?q=1600+Amphitheatre+Parkway" target="_blank" rel="noopener">1600 Example Ave, City — <em>Find us on map</em></a></li>
+          <li><i class="fa fa-envelope"></i> hello@ziplock.tech</li>
+          <li><i class="fa fa-phone"></i> +1 (555) 123-4567</li>
+        </ul>
+
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="Github"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form glass">
+        <form id="contactForm">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option value="consult">Consultation</option>
+            <option value="training">Training</option>
+            <option value="web">Web development</option>
+            <option value="mobile">Mobile app</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your needs..." required></textarea>
+
+          <button class="btn primary" type="submit">Send Message</button>
+          <div id="formMsg" class="muted" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand-footer">Ziplock &copy; <span id="year"></span></p>
+        <p class="muted">Building people & products — one cohort & one product at a time.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#training">Training</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="training.js"></script>
+</body>
+</html>
+
